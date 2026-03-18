@@ -475,3 +475,6 @@ support@phrase.com
 ## Get help / support
 
 Please contact [support@phrase.com](mailto:support@phrase.com?subject=[GitHub]%20phrase-go) and we can take more direct action toward finding a solution.
+
+
+# New change in the Readme
